@@ -1,0 +1,24 @@
+body {
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.nav-link.btn.btn-link {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.nav-link.btn.btn-link:hover,
+.nav-link.btn.btn-link:focus {
+  color: #fff;
+}
+
+.dropdown-menu {
+  min-width: 15rem;
+}
+
+.certificado-meta {
+  font-size: 0.85rem;
+}
